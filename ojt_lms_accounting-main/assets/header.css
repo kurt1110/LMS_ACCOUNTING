@@ -1,0 +1,225 @@
+/* Sidebar shell and branding: adjust width, spacing, and gradient here. */
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex: 0 0 270px;
+    flex-direction: column;
+    width: 270px;
+    height: 100vh;
+    min-height: 100vh;
+    padding: 22px 16px 16px;
+    overflow-y: auto;
+    color: #e2e8f0;
+    background:
+        radial-gradient(ellipse at 100% 0, rgba(79, 70, 229, .26), transparent 42%),
+        linear-gradient(165deg, #172033, #0f172a 72%);
+}
+
+.sidebar-brand {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    gap: 12px;
+    padding: 4px 8px 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, .12);
+}
+
+.brand-mark {
+    display: grid;
+    width: 40px;
+    height: 40px;
+    flex: 0 0 40px;
+    place-items: center;
+    border-radius: 11px;
+    color: #fff;
+    background: linear-gradient(135deg, #4f46e5, #0ea5e9);
+    box-shadow: 0 4px 12px rgba(79, 70, 229, .25);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.brand-copy {
+    display: grid;
+    min-width: 0;
+    gap: 2px;
+}
+
+.brand-copy strong {
+    color: #fff;
+    font-size: 14px;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+.brand-copy small {
+    color: #94a3b8;
+    font-size: 11px;
+    letter-spacing: .04em;
+}
+
+/* Signed-in identity is grouped separately from navigation destinations. */
+.user-profile {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    gap: 11px;
+    margin: 18px 0 22px;
+    padding: 11px 10px;
+    border: 1px solid rgba(255, 255, 255, .1);
+    border-radius: 11px;
+    background: rgba(255, 255, 255, .055);
+}
+
+.user-avatar {
+    display: grid;
+    width: 36px;
+    height: 36px;
+    flex: 0 0 36px;
+    place-items: center;
+    border-radius: 50%;
+    color: #e0e7ff;
+    background: rgba(99, 102, 241, .28);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.user-meta {
+    display: grid;
+    min-width: 0;
+    gap: 2px;
+}
+
+.user-meta strong {
+    color: #f8fafc;
+    font-size: 13px;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+.user-meta small {
+    color: #a5b4fc;
+    font-size: 11px;
+}
+
+/* Navigation groups keep modules and administration easy to scan. */
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.nav-group {
+    display: grid;
+    gap: 3px;
+}
+
+.nav-section {
+    margin: 0 10px 6px;
+    color: #94a3b8;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .1em;
+    line-height: 1.4;
+    text-transform: uppercase;
+}
+
+.nav-link {
+    display: flex;
+    min-height: 40px;
+    min-width: 0;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 11px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    color: #cbd5e1;
+    font-size: 13px;
+    line-height: 1.4;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: color .15s ease, background-color .15s ease, border-color .15s ease;
+}
+
+.nav-link:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, .075);
+}
+
+.nav-link[aria-current="page"] {
+    border-color: rgba(165, 180, 252, .2);
+    color: #fff;
+    background: rgba(99, 102, 241, .2);
+    box-shadow: inset 3px 0 #818cf8;
+}
+
+.nav-link-placeholder {
+    color: #aeb9ca;
+}
+
+/* The account action stays visually separate at the bottom of the desktop nav. */
+.sidebar-footer {
+    margin-top: auto;
+    padding-top: 18px;
+}
+
+.logout-form {
+    margin: 0;
+}
+
+.logout-form .nav-link {
+    width: 100%;
+    background: transparent;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 400;
+    text-align: left;
+}
+
+.nav-link-logout:hover {
+    color: #fecaca;
+    background: rgba(239, 68, 68, .12);
+}
+
+/* On small screens the fixed sidebar becomes a compact navigation header. */
+@media (max-width: 850px) {
+    .layout {
+        display: block;
+    }
+
+    .sidebar {
+        position: static;
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        padding: 16px;
+        overflow: visible;
+    }
+
+    .sidebar-nav {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+        gap: 12px;
+    }
+
+    .sidebar-footer {
+        margin-top: 14px;
+        padding-top: 14px;
+        border-top: 1px solid rgba(255, 255, 255, .12);
+    }
+}
+
+@media (max-width: 520px) {
+    .sidebar-nav {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-section {
+        margin-top: 4px;
+    }
+}

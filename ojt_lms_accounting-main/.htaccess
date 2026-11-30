@@ -1,0 +1,6 @@
+Options -Indexes
+DirectoryIndex portal.php
+
+RewriteEngine On
+RewriteRule ^(?:config|includes|process|routes|database|scripts|vendor)(?:/|$) - [F,NC,L]
+RewriteRule (^|/)\. - [F,L]
