@@ -1,0 +1,316 @@
+/* Audit page heading: adjust the accent, page width, and title spacing here. */
+.audit-page {
+    width: min(100%, 1240px);
+    margin: 0 auto;
+}
+
+.audit-heading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 26px;
+}
+
+.audit-mark {
+    display: grid;
+    width: 52px;
+    height: 52px;
+    flex: 0 0 52px;
+    place-items: center;
+    border-radius: 14px;
+    color: #fff;
+    background: linear-gradient(135deg, #4f46e5, #0ea5e9);
+    box-shadow: 0 8px 18px rgba(79, 70, 229, .2);
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.audit-eyebrow {
+    margin: 0 0 3px;
+    color: #4f46e5;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+.audit-heading h1 {
+    margin: 0;
+    color: #0f172a;
+    font-size: clamp(24px, 3vw, 32px);
+    letter-spacing: -.03em;
+    line-height: 1.25;
+}
+
+.audit-intro {
+    margin: 4px 0 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* The activity card header and company filter share a flexible toolbar. */
+.audit-card {
+    padding: clamp(20px, 3vw, 28px);
+}
+
+.audit-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.audit-section-heading h2 {
+    margin: 0 0 4px;
+    color: #0f172a;
+    font-size: 18px;
+}
+
+.audit-section-heading p {
+    margin: 0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.audit-count {
+    padding: 5px 10px;
+    border: 1px solid #e0e7ff;
+    border-radius: 999px;
+    color: #4338ca;
+    background: #eef2ff;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.audit-filter {
+    display: grid;
+    gap: 8px;
+    margin-bottom: 18px;
+    padding: 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #f8fafc;
+}
+
+.audit-filter label {
+    margin: 0;
+    color: #475569;
+    font-size: 12px;
+}
+
+.audit-filter-controls {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.audit-filter-field {
+    display: grid;
+    gap: 8px;
+    width: min(100%, 300px);
+}
+
+.audit-filter-controls select {
+    width: min(100%, 360px);
+    margin: 0;
+}
+
+.audit-filter-controls input[type="date"] {
+    width: min(100%, 360px);
+    margin: 0;
+}
+
+.audit-card .audit-table {
+    margin-top: 0;
+}
+
+.audit-table th,
+.audit-table td {
+    padding: 15px 18px;
+}
+
+.audit-table .audit-timestamp,
+.audit-table .audit-ip {
+    white-space: nowrap;
+}
+
+.audit-details {
+    min-width: 240px;
+    max-width: 420px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.audit-action {
+    display: inline-block;
+    padding: 4px 8px;
+    border: 1px solid #e0e7ff;
+    border-radius: 7px;
+    color: #4338ca;
+    background: #eef2ff;
+    font-size: 12px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.audit-empty {
+    padding: 28px 16px;
+    color: #64748b;
+    text-align: center;
+}
+
+.audit-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 18px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.audit-page-size {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-right: auto;
+}
+
+.audit-page-size label {
+    margin: 0;
+    color: #64748b;
+}
+
+.audit-page-size select {
+    width: auto;
+    min-width: 76px;
+    margin: 0;
+}
+
+.audit-update-status {
+    margin: 0;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.audit-update-status:empty {
+    display: none;
+}
+
+.audit-pagination a,
+.audit-pagination span {
+    padding: 7px 10px;
+    border: 1px solid #e2e8f0;
+    border-radius: 7px;
+    background: #fff;
+    text-decoration: none;
+}
+
+.audit-pagination a {
+    color: #4338ca;
+    font-weight: 600;
+}
+
+.audit-pagination a:hover {
+    background: #eef2ff;
+}
+
+.audit-pagination .is-disabled {
+    color: #94a3b8;
+    background: #f8fafc;
+}
+
+@media (max-width: 700px) {
+    .audit-heading {
+        align-items: flex-start;
+        margin-bottom: 20px;
+    }
+
+    .audit-mark {
+        width: 44px;
+        height: 44px;
+        flex-basis: 44px;
+    }
+
+    .audit-filter-controls,
+    .audit-filter-field,
+    .audit-filter-controls select,
+    .audit-filter-controls button {
+        width: 100%;
+    }
+
+    .audit-pagination {
+        justify-content: center;
+    }
+
+    .audit-page-size {
+        justify-content: center;
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .audit-card .audit-table {
+        display: block;
+        overflow: visible;
+        border: 0;
+        border-radius: 0;
+        background: transparent;
+    }
+
+    .audit-table thead {
+        display: none;
+    }
+
+    .audit-table tbody {
+        display: grid;
+        gap: 14px;
+    }
+
+    .audit-table tbody tr {
+        display: grid;
+        padding: 8px 14px;
+        border: 1px solid #e2e8f0;
+        border-radius: 10px;
+        background: #fff;
+        box-shadow: 0 4px 12px rgba(15, 23, 42, .04);
+    }
+
+    .audit-table tbody td,
+    .audit-table tbody .audit-details,
+    .audit-table tbody .audit-timestamp,
+    .audit-table tbody .audit-ip {
+        display: grid;
+        grid-template-columns: minmax(88px, 30%) minmax(0, 1fr);
+        gap: 10px;
+        min-width: 0;
+        max-width: none;
+        padding: 9px 0;
+        border-bottom: 1px solid #f1f5f9;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    .audit-table tbody td::before {
+        content: attr(data-label);
+        color: #64748b;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: .035em;
+        text-transform: uppercase;
+    }
+
+    .audit-table tbody tr:last-child td:last-child {
+        border-bottom: 0;
+    }
+
+    .audit-table tbody .audit-empty {
+        display: block;
+        padding: 20px 10px;
+        border: 0;
+        text-align: center;
+    }
+}

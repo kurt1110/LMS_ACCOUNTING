@@ -1,0 +1,6 @@
+.env
+/vendor/
+/uploads/profile-pictures/*
+!/uploads/profile-pictures/.htaccess
+/uploads/branding/*
+!/uploads/branding/.htaccess

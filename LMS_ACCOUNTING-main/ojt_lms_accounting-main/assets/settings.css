@@ -1,0 +1,372 @@
+/* Settings page heading: adjust the accent mark and copy hierarchy here. */
+.settings-page {
+    width: min(100%, 980px);
+    margin: 0 auto;
+}
+
+.settings-heading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 26px;
+}
+
+.settings-mark {
+    display: grid;
+    width: 52px;
+    height: 52px;
+    flex: 0 0 52px;
+    place-items: center;
+    border-radius: 14px;
+    color: #fff;
+    background: linear-gradient(135deg, #4f46e5, #0ea5e9);
+    box-shadow: 0 8px 18px rgba(79, 70, 229, .2);
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.settings-eyebrow {
+    margin: 0 0 3px;
+    color: #4f46e5;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+.settings-heading h1 {
+    margin: 0;
+    color: #0f172a;
+    font-size: clamp(24px, 3vw, 32px);
+    letter-spacing: -.03em;
+    line-height: 1.25;
+}
+
+.settings-intro {
+    margin: 4px 0 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Each form section is a separate card for easier scanning and editing. */
+.settings-form {
+    display: grid;
+    gap: 18px;
+}
+
+.settings-card {
+    min-width: 0;
+    padding: clamp(20px, 3vw, 28px);
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 10px 25px -5px rgba(15, 23, 42, .05);
+}
+
+.settings-section-heading {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    margin-bottom: 22px;
+}
+
+.settings-step {
+    display: grid;
+    width: 34px;
+    height: 34px;
+    flex: 0 0 34px;
+    place-items: center;
+    border: 1px solid #e0e7ff;
+    border-radius: 10px;
+    color: #4f46e5;
+    background: #eef2ff;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.settings-section-heading h2 {
+    margin: 0 0 4px;
+    color: #0f172a;
+    font-size: 17px;
+}
+
+.settings-section-heading p {
+    margin: 0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* Two-column form on desktop; the wide field spans both columns. */
+.settings-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 20px;
+}
+
+.settings-field {
+    min-width: 0;
+}
+
+.settings-field label {
+    margin-bottom: 7px;
+}
+
+.settings-field input {
+    margin: 0;
+}
+
+.settings-field select {
+    margin: 0;
+}
+
+.settings-field small {
+    display: block;
+    margin-top: 7px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.settings-field-wide {
+    grid-column: 1 / -1;
+}
+
+.package-notice {
+    padding: 18px;
+    border: 1px solid #e0e7ff;
+    border-radius: 10px;
+    background: #f8faff;
+}
+
+.package-notice p,
+.package-help {
+    margin: 0;
+    color: #475569;
+    font-size: 14px;
+}
+
+.settings-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: 12px;
+    color: #4338ca;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.settings-link:hover {
+    color: #312e81;
+    text-decoration: underline;
+}
+
+.package-status {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #f8fafc;
+}
+
+.package-status-label {
+    color: #475569;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.package-help {
+    margin-top: 12px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.client-package-selector {
+    display: flex;
+    align-items: flex-end;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.client-package-selector .settings-field {
+    width: min(100%, 420px);
+}
+
+.selected-client-name {
+    margin: 0 0 14px;
+    color: #475569;
+    font-size: 14px;
+}
+
+.module-toggle-list {
+    display: grid;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.module-toggle {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #fff;
+    cursor: pointer;
+}
+
+.module-toggle input {
+    width: 18px;
+    height: 18px;
+    flex: 0 0 18px;
+    min-height: 0;
+    margin: 2px 0 0;
+    padding: 0;
+    border: 0;
+    accent-color: #4f46e5;
+}
+
+.module-toggle span {
+    display: grid;
+    gap: 4px;
+}
+
+.module-toggle strong {
+    color: #0f172a;
+    font-size: 14px;
+}
+
+.module-toggle small {
+    color: #64748b;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.settings-actions {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.branding-logo-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.branding-logo-picker {
+    position: relative;
+    display: flex;
+    min-height: 120px;
+    align-items: center;
+    gap: 18px;
+    width: 100%;
+    margin: 0;
+    padding: 18px;
+    border: 2px dashed #cbd5e1;
+    border-radius: 12px;
+    background: #f8fafc;
+    cursor: pointer;
+    transition: border-color .15s ease, background-color .15s ease;
+}
+
+.branding-logo-picker:hover {
+    border-color: #6366f1;
+    background: #f5f6ff;
+}
+
+.branding-logo-picker:focus-within {
+    outline: 3px solid #a5b4fc;
+    outline-offset: 3px;
+}
+
+.branding-logo-preview {
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 700;
+    transition: width .15s ease, height .15s ease, border-radius .15s ease, background-color .15s ease;
+}
+
+.branding-logo-preview img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    object-fit: cover;
+    object-position: center;
+}
+
+.branding-logo-picker-copy {
+    display: grid;
+    gap: 4px;
+}
+
+.branding-logo-picker-copy strong {
+    color: #334155;
+    font-size: 14px;
+}
+
+.branding-logo-picker-copy small {
+    margin: 0;
+    color: #64748b;
+    font-size: 12px;
+}
+
+.branding-file-input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    min-height: 0;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+    .settings-heading {
+        align-items: flex-start;
+        margin-bottom: 20px;
+    }
+
+    .settings-mark {
+        width: 44px;
+        height: 44px;
+        flex-basis: 44px;
+    }
+
+    .settings-fields {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .settings-field-wide {
+        grid-column: auto;
+    }
+
+    .settings-actions,
+    .settings-actions button {
+        width: 100%;
+    }
+
+    .branding-logo-picker {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .client-package-selector {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .client-package-selector .settings-field {
+        width: 100%;
+    }
+}
