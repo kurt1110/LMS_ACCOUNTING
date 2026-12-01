@@ -1,6 +1,0 @@
-{
-    "name": "harold/lms-accounting",
-    "require": {
-        "vlucas/phpdotenv": "^5.8"
-    }
-}
